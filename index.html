@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WinterVacations — Minecraft modpack utility</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101b2c;color:#eaf2ff;font:16px/1.65 system-ui,sans-serif}main{max-width:900px;margin:auto;padding:64px 24px}header{border-bottom:1px solid #42536b;padding-bottom:38px}h1{font-size:clamp(2.6rem,8vw,4.7rem);line-height:1.04;margin:0 0 16px;letter-spacing:-.05em}h2{font-size:1.35rem;margin-top:0}p{color:#c3d2e8}.tag{color:#a6e2fc;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}a{color:#a6e2fc}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin:32px 0}.card{background:#1b2b42;border:1px solid #40536c;padding:22px;border-radius:12px}pre{white-space:pre-wrap;padding:18px;border-radius:8px;background:#0b1524;color:#cef5ff}footer{margin-top:42px}
+</style>
+</head>
+<body><main><header><p class="tag">Personal Minecraft utility</p><h1>WinterVacations</h1><p>Inspect modpacks, discover mods, and plan compatible updates without redistributing files.</p><a href="https://github.com/W13A-9/WinterVacations#readme">Project documentation</a></header><section class="grid"><article class="card"><h2>Inspect</h2><p>Read exported modpack manifests locally, without an API key.</p></article><article class="card"><h2>Discover</h2><p>Search official CurseForge project metadata by Minecraft version and mod loader.</p></article><article class="card"><h2>Plan updates</h2><p>Find candidate newer releases without changing your installation.</p></article></section><section><h2>Get started</h2><p>Install Python 3.10+ and use the command-line utility. An approved API key is required for online functions.</p><pre>python wintervacations.py inspect manifest.json
+python wintervacations.py search "performance" --version 1.21.1 --loader fabric
+python wintervacations.py updates manifest.json</pre></section><section><h2>Responsible API use</h2><p>Personal and non-commercial. No mod file redistribution, mirroring or download bypass. Keys stay local. Compatibility checks are based on metadata and require manual verification. The live integration is pending API approval.</p></section><footer><p>Independent project, not affiliated with Mojang or CurseForge. <a href="https://docs.curseforge.com/rest-api/">CurseForge API reference</a>.</p></footer></main></body></html>
